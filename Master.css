@@ -1,0 +1,99 @@
+body {
+    background-color: #e65400da;
+    font-family: "Fugaz One", sans-serif;
+}
+
+header {
+    background-color: #f34d0096;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 2em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-bottom: 4px solid #ff6f00;
+    border-radius: 20px;
+}
+
+nav {
+    margin-top: 10px;
+    text-align: center;
+    background-color: #f34d0096;
+    padding: 10px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1.2em;
+    transition: color 0.3s ease;
+}
+
+section {
+    padding: 20px;
+    background-color: #ffffffb3;
+    margin: 20px auto;
+    max-width: 1200px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    border-bottom: 2px solid #ff6f00;
+    padding-bottom: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+    color: #333;
+    
+}
+
+.game {
+    display: inline-block;
+    width: 250px;
+    margin: 15px;
+    vertical-align: top;
+    text-align: center;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.game:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.game img {
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.game h3 {
+    margin: 10px 0;
+    font-size: 1.2em;
+    color: #ff6f00;
+}
+
+.game p {
+    padding: 0 10px 15px;
+    font-size: 0.95em;
+    color: #555;
+}
+
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #f34d0096;
+    color: white;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.2);
+    border-top: 4px solid #ff6f00;
+    border-radius: 20px;
+}
+
